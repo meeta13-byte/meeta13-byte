@@ -25,10 +25,6 @@ Hi, I'm Meet. I'm a 3rd-year CSE (AI & ML) student who likes building real Andro
 
 ## 💼 Projects
 
-### FinKlar: Smart Money Manager
-Android app that tracks your money automatically. It reads transaction SMS, auto-categorises expenses, and lets you log cash spending by voice. *(Private repo, coming soon to the Play Store.)*
-Kotlin, Jetpack Compose, Room, Firebase, Gemini
-
 ### [CCTV Fire Vision](https://github.com/meeta13-byte/cctv-fire-vision)
 Early fire and smoke detection for ordinary CCTV, USB, and phone cameras, built on PyTorch and YOLO11, with alerts that adapt to each camera's location.
 Python, PyTorch, YOLO
