@@ -4,8 +4,6 @@
 
 B.Tech CSE (AI & ML) student at Shri Ramdeobaba College of Engineering and Management, Nagpur
 
-<img src="./profile-3d-contrib/profile-night-green.svg" alt="Meet Agrawal's 3D GitHub contribution graph" width="100%" />
-
 </div>
 
 ---
@@ -45,3 +43,11 @@ Python, scikit-learn, Streamlit
 
 - **LinkedIn:** [Meet Agrawal](https://www.linkedin.com/in/meet-agrawal-6003592a8)
 - **GitHub:** [meeta13-byte](https://github.com/meeta13-byte)
+
+---
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-green.svg" alt="Meet Agrawal's 3D GitHub contribution graph" width="100%" />
+
+</div>
